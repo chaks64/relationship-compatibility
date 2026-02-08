@@ -173,9 +173,7 @@ function App() {
               <button type="submit" className="primary">
                 Calculate Compatibility
               </button>
-              <p className="microcopy">
-                100% fake. 200% adorable. 110% guaranteed smiles.
-              </p>
+              <p className="microcopy">110% guaranteed smiles.</p>
             </form>
           </section>
         )}
